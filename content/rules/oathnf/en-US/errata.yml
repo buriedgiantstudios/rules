@@ -10,3 +10,11 @@
     - v1
   rules:
     - '24.3.1'
+- text: >
+    Adventurers *can* use battle plans when defending in campaigns. This text should read:<BR> 
+    "On her turn, the Queen cannot use card powers, and she ignores card powers held by Adventurers, except for battle plans they use while defending in campaigns. 
+    The Adventurers always follows card powers. On Adventurers' turns, they can use card powers to affect the Queen." (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '27.11'
