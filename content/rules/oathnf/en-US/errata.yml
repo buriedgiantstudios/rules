@@ -18,3 +18,10 @@
     - v1
   rules:
     - '27.11'
+- text: >
+    This fallback rule should be added to this section:<BR>
+    "The player holding the Eye makes any choices not specified by these rules." (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '19.2'
