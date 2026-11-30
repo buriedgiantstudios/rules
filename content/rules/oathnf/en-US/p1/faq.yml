@@ -11,3 +11,7 @@
   a: Two advisers, one from the World and one from the Beacon.
   rules:
     - '33.5'
+- q: If a card counts suits you 'rule', should the stance suit add to it?
+  a: Yes.
+  rules:
+    - '19.4'
