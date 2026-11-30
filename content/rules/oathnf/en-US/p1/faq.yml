@@ -7,3 +7,7 @@
   rules:
     - '15.7'
     - '7.2.4'
+- q: In a solo game, how many advisers should I end up with if I'm resolving both the World and the Beacon?
+  a: Two advisers, one from the World and one from the Beacon.
+  rules:
+    - '33.5'
