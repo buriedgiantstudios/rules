@@ -203,7 +203,7 @@
       children:
         - text: Places their pawn on any site.
         - text: Chooses 1 legacy card to keep facedown, returning the other to the legacy deck. _The legacy goals are on the first Chronicle task card._
-        - text: Chooses 1 denizen card to keep in their Advisers area by their player board, then discards the other 2 cards facedown.
+        - text: Chooses 1 denizen card to keep facedown in their Advisers area by their player board, then discards the other 2 cards facedown.
       posttext: When discarding cards, discard to the Provinces discard pile if your pawn is in the Cradle, to the Hinterland pile if your pawn is in the Provinces, or to the Cradle pile if your pawn is in the Hinterland.
 
 - name: Setup for Later Games

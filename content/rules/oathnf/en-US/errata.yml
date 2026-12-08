@@ -25,3 +25,9 @@
     - v1
   rules:
     - '19.2'
+- text: >
+    This should specify that your starting adviser is facedown. (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '3.5.3'
