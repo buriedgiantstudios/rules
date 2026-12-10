@@ -2311,7 +2311,7 @@
             <br><br>
             If she does not have enough minions to meet her Zeal, she gains minions until her board has minions equal to her Zeal.
 
-        - name: 'If the site is ruled by bandits:'
+        - name: 'If the site is ruled by bandits or cannot be ruled:'
           text: >
             Replace as many bandits as possible with minions from the Queen's board, and remove the rest. If the Queen cannot replace at least one bandit, she gains 2 minions and skips this action.
             <br><br>

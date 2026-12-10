@@ -31,3 +31,9 @@
     - v1
   rules:
     - '3.5.3'
+- text: >
+    The header should read 'is ruled by bandits or cannot be ruled'. (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '30.1.3'
