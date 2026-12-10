@@ -262,3 +262,9 @@
      No. Gain is the only keyword that lets you add a piece to your play area directly from a supply.
   rules: 
     - '23.1.12'
+
+- q: Does turn order change at the end of the very last round before the end game?
+  a: >
+     Yes. Follow the normal procedure for changing initiative at the end of a round before breaking ties based on initiative.
+  rules: 
+    - '6.2.3.1'
