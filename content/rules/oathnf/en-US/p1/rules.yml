@@ -1764,7 +1764,7 @@
       pretext: >
         Resolve the Wake Phase as normal for a player. _For example, if the Servant's pawn is at a site with favor or secrets on it, and no other pawn is there, they take 1 resource._ If they could take either favor or secrets from their site, they take a secret from it.
         <br><br>
-        If the acting Servant is an Exile or Chancellor, and no Citizen player meets the Successor goal, flip their **Star and Reap cards** to show the gold goal icon. If they are a **Citizen**, or if any Citizen currently meets the Successor goal, flip them to show the **purple** goal icon.
+        If the acting Servant is an Exile or Chancellor, and no Citizen player meets the Successor goal, flip their **Star and Reap cards** to show the gold goal icon. If they are a **Citizen**, or if any Citizen player currently meets the Successor goal, flip them to show the **purple** goal icon.
 
     - name: Act Phase
       pretext: >
