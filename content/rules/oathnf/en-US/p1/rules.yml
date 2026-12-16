@@ -1228,7 +1228,7 @@
           text: When refreshing their Supply in the Rest Phase, Citizens refresh their Supply to match the Chancellor's Supply.
 
         - name: Chancellor's Eye.
-          text: A Citizen can only move Imperial warbands from their site to their player board with the Chancellor's consent.
+          text: A Citizen can only move Imperial warbands from sites to their player board with the Chancellor's consent.
 
         - name: Warband Transfers.
           text: As a minor action, an Imperial player may move warbands to and from their board and another Imperial player's board if that player's pawn is at their site and consents.
