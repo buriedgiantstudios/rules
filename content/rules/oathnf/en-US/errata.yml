@@ -56,3 +56,9 @@
     - v1
   rules:
     - '13.3.5'
+- text: >
+    This text is modified to include Visions and specify what happens to favor and secrets, as in discarding. (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '16.4'

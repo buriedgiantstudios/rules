@@ -1496,10 +1496,10 @@
       pretext: Immediately following—nothing happens between.
     - name: Burn (favor, secret)
       pretext: Move the favor or secret to the shared bank.
-    - name: Bury (denizen)
-      pretext: Add the denizen to the bottom of the world deck, ignoring the locked restriction. If it's an edifice, return it to the bottom of the edifice deck instead, ignoring the locked restriction.
+    - name: Bury (denizen, Vision)
+      pretext: Add the card to the bottom of the world deck. If it's an edifice, return it to the bottom of the edifice deck instead. Ignore the locked restriction. Move favor from the buried card to the matching favor bank. Move secrets from it to the acting player's board and flip them facedown.
     - name: Bury (relic)
-      pretext: Add the relic to the bottom of the relic deck, ignoring the locked restriction.
+      pretext: Add the relic to the bottom of the relic deck, ignoring the locked restriction. Move secrets from it to the acting player's board and flip them facedown.
     - name: Card
       pretext: Denizen or relic. _Even though sites and legacies are physically cards, you won't interact with them unless they are named explicitly. Sorry this isn't fully intuitive!_
     - name: Cradleward
