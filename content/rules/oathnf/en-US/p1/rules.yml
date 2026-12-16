@@ -1072,7 +1072,7 @@
           text: This site has no power.
 
         - name: Coast.
-          text: Traveling from here to a Coast or Island costs only 1 Supply and ignores other Travel modifiers _(Mountain, Pass, etc.)_.
+          text: Traveling from here to a Coast or Island costs only 1 Supply and ignores other site Travel modifiers _(Mountain, Pass, etc.)_.
 
         - name: Island.
           text: This site has the Coast power. Traveling to it costs 2 Supply more than its normal Travel cost unless you're traveling from a Coast or Island. _Also, the Sunken Isles site has no capacity, so it cannot usually be targeted in a Campaign (see full rules at `rule:9.10.5`)._

@@ -43,3 +43,9 @@
     - v1
   rules:
     - '20.1'
+- text: >
+    This text should read '...ignores other **site** Travel modifiers.' (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '7.4.2.1'
