@@ -2120,7 +2120,7 @@
   children:
     - name: Victory
       pretext: >
-        The Queen of Shadows can win exactly like the Chancellor does: through a Stable Regime die roll or from War Exhaustion at the end of the game.
+        The Queen of Shadows can win exactly like the Chancellor does through a Stable Regime die roll, and wins automatically at the end of the final round.
         <br><br>
         The Adventurers win immediately if **every Adventurer has gained a title card** and **no prisoners are on the map**. You will learn about both titles and prisoners now.
 
