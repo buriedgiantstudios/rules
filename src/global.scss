@@ -83,6 +83,11 @@ body {
   --ion-text-color: #000;
 }
 
+html.plt-mobile ion-app {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
 ion-title,
 ion-toolbar,
 ion-item {
