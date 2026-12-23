@@ -709,7 +709,7 @@
           pretext: Many sites have a power that changes how you can travel between them, as listed below. There are more site powers than this—the full list of site powers is in `rule:10.5`.
           children:
             - name: Coast.
-              text: Traveling from here to a Coast or Island costs only 1 Supply and ignores other Travel modifiers _(Mountain, Pass, etc.)_.
+              text: Traveling from here to a Coast or Island costs only 1 Supply and ignores other site Travel modifiers _(Mountain, Pass, etc.)_.
 
             - name: Island.
               text: This site has the Coast power. Traveling to it costs 2 Supply more than its normal Travel cost unless you're traveling from a Coast or Island. _Also, the Sunken Isles has no capacity, so it cannot usually be targeted in a Campaign (`rule:9.10.5`)._
@@ -1072,7 +1072,7 @@
           text: This site has no power.
 
         - name: Coast.
-          text: Traveling from here to a Coast or Island costs only 1 Supply and ignores other Travel modifiers _(Mountain, Pass, etc.)_.
+          text: Traveling from here to a Coast or Island costs only 1 Supply and ignores other site Travel modifiers _(Mountain, Pass, etc.)_.
 
         - name: Island.
           text: This site has the Coast power. Traveling to it costs 2 Supply more than its normal Travel cost unless you're traveling from a Coast or Island. _Also, the Sunken Isles site has no capacity, so it cannot usually be targeted in a Campaign (see full rules at `rule:9.10.5`)._
@@ -1228,7 +1228,7 @@
           text: When refreshing their Supply in the Rest Phase, Citizens refresh their Supply to match the Chancellor's Supply.
 
         - name: Chancellor's Eye.
-          text: A Citizen can only move Imperial warbands from their site to their player board with the Chancellor's consent.
+          text: A Citizen can only move Imperial warbands from sites to their player board with the Chancellor's consent.
 
         - name: Warband Transfers.
           text: As a minor action, an Imperial player may move warbands to and from their board and another Imperial player's board if that player's pawn is at their site and consents.
@@ -1496,10 +1496,10 @@
       pretext: Immediately following—nothing happens between.
     - name: Burn (favor, secret)
       pretext: Move the favor or secret to the shared bank.
-    - name: Bury (denizen)
-      pretext: Add the denizen to the bottom of the world deck, ignoring the locked restriction. If it's an edifice, return it to the bottom of the edifice deck instead, ignoring the locked restriction.
+    - name: Bury (denizen, Vision)
+      pretext: Add the card to the bottom of the world deck. If it's an edifice, return it to the bottom of the edifice deck instead. Ignore the locked restriction. Move favor from the buried card to the matching favor bank. Move secrets from it to the acting player's board and flip them facedown.
     - name: Bury (relic)
-      pretext: Add the relic to the bottom of the relic deck, ignoring the locked restriction.
+      pretext: Add the relic to the bottom of the relic deck, ignoring the locked restriction. Move secrets from it to the acting player's board and flip them facedown.
     - name: Card
       pretext: Denizen or relic. _Even though sites and legacies are physically cards, you won't interact with them unless they are named explicitly. Sorry this isn't fully intuitive!_
     - name: Cradleward
@@ -2120,7 +2120,7 @@
   children:
     - name: Victory
       pretext: >
-        The Queen of Shadows can win exactly like the Chancellor does: through a Stable Regime die roll or from War Exhaustion at the end of the game.
+        The Queen of Shadows can win exactly like the Chancellor does through a Stable Regime die roll, and wins automatically at the end of the final round.
         <br><br>
         The Adventurers win immediately if **every Adventurer has gained a title card** and **no prisoners are on the map**. You will learn about both titles and prisoners now.
 

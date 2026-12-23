@@ -43,3 +43,28 @@
     - v1
   rules:
     - '20.1'
+- text: >
+    This text should read '...ignores other **site** Travel modifiers.' (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '7.4.2.1'
+    - '10.5.2'
+- text: >
+    This text should read 'from sites' rather than "from their site" to cover card effects that affect other sites. (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '13.3.5'
+- text: >
+    This text is modified to include Visions and specify what happens to favor and secrets, as in discarding. (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '16.4'
+- text: >
+    This text has changed—the Queen wins automatically at the end of the eighth round, not by following War Exhaustion rules. (NOT YET IN PRINT)
+  versions:
+    - v1
+  rules:
+    - '27.1'
